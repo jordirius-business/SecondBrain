@@ -3,20 +3,328 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SecondBrain</title>
-<link rel="stylesheet" href="styles.css">
+<title>SecondBrain · Tu día, todo en un lugar</title>
+<meta name="description" content="Entrenamiento, comidas, hábitos, finanzas, diario, proyectos y calendario en una sola app, con un coach de IA que propone y solo guarda lo que confirmas.">
+<meta name="theme-color" content="#F6F4EF">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SecondBrain">
+<meta property="og:title" content="SecondBrain · Tu día, todo en un lugar">
+<meta property="og:description" content="Entrenamiento, comidas, hábitos, finanzas, diario, proyectos y calendario en una sola app, con un coach de IA que solo guarda lo que confirmas.">
+<meta property="og:url" content="https://jordirius-business.github.io/SecondBrain/">
+<meta property="og:image" content="https://jordirius-business.github.io/SecondBrain/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="landing.css">
+<script>
+  // Hide the page until landing.js has applied the language, so Spanish does not flash first.
+  document.documentElement.classList.add('i18n-pending');
+  setTimeout(() => document.documentElement.classList.remove('i18n-pending'), 1500);
+</script>
+<script src="landing.js" defer></script>
 </head>
-<body>
-<main>
-  <header><a href="./">secondbrain.</a></header>
-  <h1>SecondBrain</h1>
-  <p>Aplicación personal para planificar y registrar entrenamiento, alimentación, diario y proyectos, con un coach de IA opcional que solo propone y nunca guarda sin tu confirmación.</p>
-  <div class="card">
-    <p><a href="privacidad.html">Política de privacidad</a></p>
-    <p><a href="eliminar-cuenta.html">Eliminar tu cuenta</a></p>
-    <p>Soporte: <a href="mailto:jordirius.business@gmail.com">jordirius.business@gmail.com</a></p>
+<body data-support="jordirius.business@gmail.com">
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="./" aria-label="SecondBrain">
+      <img src="assets/logo.png" alt="" width="40" height="40">
+      <span class="wordmark">secondbrain<span>.</span></span>
+    </a>
+    <nav class="nav" aria-label="Secciones" data-i18n-aria="nav.aria">
+      <a href="#features" data-i18n="nav.features">Funciones</a>
+      <a href="#coach" data-i18n="nav.coach">Coach IA</a>
+      <a href="#privacy" data-i18n="nav.privacy">Privacidad</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Idioma · Language">
+      <button type="button" data-lang="ca" aria-pressed="false" lang="ca" title="Català">CA</button>
+      <button type="button" data-lang="es" aria-pressed="true" lang="es" title="Español">ES</button>
+      <button type="button" data-lang="en" aria-pressed="false" lang="en" title="English">EN</button>
+    </div>
   </div>
-  <footer><p>Responsable: Jordi Rius Castro · España</p></footer>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Tu vida, con claridad</p>
+        <h1 data-i18n="hero.title">Tu día, <em>todo en un lugar</em>.</h1>
+        <p class="lead" data-i18n="hero.lead">Entrenamientos, comidas, hábitos, finanzas, diario, proyectos y calendario en una sola app. Y un coach de IA que te ayuda a planificarlo, pero solo guarda lo que tú confirmas.</p>
+        <div class="actions">
+          <a class="btn btn-primary" data-mailto href="mailto:jordirius.business@gmail.com?subject=Invitaci%C3%B3n%20a%20SecondBrain" data-i18n="cta.invite">Pide una invitación</a>
+          <a class="store" data-store="appStore" href="https://apps.apple.com/es/app/id6839811402" rel="noopener"><small data-i18n="store.on">Disponible en</small><b>App Store</b></a>
+          <span class="store store-soon" data-store="googlePlay"><small data-i18n="store.soon" data-i18n-play="store.on">Próximamente en</small><b>Google Play</b></span>
+        </div>
+        <p class="note" data-i18n="hero.note">Beta por invitación · iPhone y Android · Gratis durante la beta</p>
+      </div>
+      <div class="hero-visual">
+        <div class="glow" aria-hidden="true"></div>
+        <figure class="phone phone-hero">
+          <img data-shot="calendar" src="assets/es-calendar.jpg" width="540" height="1171" data-i18n-alt="alt.calendar" alt="Calendario de SecondBrain con un día que reúne diario, proyecto, comidas y entrenamiento">
+        </figure>
+        <div class="float float-a" aria-hidden="true">
+          <span class="dot dot-gold"></span><span data-i18n="hero.chipA">Una sola agenda</span>
+        </div>
+        <div class="float float-b" aria-hidden="true">
+          <span class="dot dot-teal"></span><span data-i18n="hero.chipB">Tú confirmas cada cambio</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="all.eyebrow">Todo en un lugar</p>
+        <h2 data-i18n="all.title">Una sola app para organizar tu día.</h2>
+        <p class="lead" data-i18n="all.lead">Cada entreno, comida, hábito, tarea y nota aparece en el mismo calendario. Abres la app y sabes qué toca hoy.</p>
+      </div>
+
+      <div class="tour" data-tour>
+        <div class="tour-tabs" role="tablist" aria-label="Módulos de SecondBrain" data-i18n-aria="tour.aria">
+          <button type="button" role="tab" id="tab-training" aria-controls="panel-training" aria-selected="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 7v10M17.5 7v10M3.5 9.5v5M20.5 9.5v5M6.5 12h11"/></svg>
+            <span data-i18n="tour.training">Entrenamiento</span>
+            <span class="tour-bar" aria-hidden="true"><span></span></span>
+          </button>
+          <button type="button" role="tab" id="tab-exercises" aria-controls="panel-exercises" aria-selected="false" tabindex="-1">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7.5 4.5 4 4.5v13c3.5 0 6 .5 8 2 2-1.5 4.5-2 8-2v-13c-3.5 0-6 .5-8 2zM12 6.5v13"/></svg>
+            <span data-i18n="tour.exercises">Ejercicios</span>
+            <span class="tour-bar" aria-hidden="true"><span></span></span>
+          </button>
+          <button type="button" role="tab" id="tab-food" aria-controls="panel-food" aria-selected="false" tabindex="-1">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v6a2 2 0 0 0 4 0V3M8 11v10M17 21V3c-2.2 1.6-3 4.4-3 8.5h3"/></svg>
+            <span data-i18n="tour.food">Alimentación</span>
+            <span class="tour-bar" aria-hidden="true"><span></span></span>
+          </button>
+          <button type="button" role="tab" id="tab-habits" aria-controls="panel-habits" aria-selected="false" tabindex="-1">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 3l3 3-3 3M4.5 11.5v-.5a5 5 0 0 1 5-5h10M7.5 21l-3-3 3-3M19.5 12.5v.5a5 5 0 0 1-5 5h-10"/></svg>
+            <span data-i18n="tour.habits">Hábitos</span>
+            <span class="tour-bar" aria-hidden="true"><span></span></span>
+          </button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7l1.8 1.8L9 5.5M4 16.5l1.8 1.8L9 15M12.5 7.5H20M12.5 17H20"/></svg>
+            <span data-i18n="tour.projects">Proyectos</span>
+            <span class="tour-bar" aria-hidden="true"><span></span></span>
+          </button>
+          <button type="button" role="tab" id="tab-finance" aria-controls="panel-finance" aria-selected="false" tabindex="-1">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13.5" rx="3"/><path d="M3 10.5h18M15 15h2.5M6.5 6l8.5-2.5 1.2 2.5"/></svg>
+            <span data-i18n="tour.finance">Finanzas</span>
+            <span class="tour-bar" aria-hidden="true"><span></span></span>
+          </button>
+          <button type="button" role="tab" id="tab-agenda" aria-controls="panel-agenda" aria-selected="false" tabindex="-1">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+            <span data-i18n="tour.agenda">Agenda</span>
+            <span class="tour-bar" aria-hidden="true"><span></span></span>
+          </button>
+        </div>
+
+        <div class="tour-body">
+          <div class="tour-panels">
+            <div class="tour-panel is-active" role="tabpanel" id="panel-training" aria-labelledby="tab-training">
+              <h3 data-i18n="f1.title">Entrena con un plan.</h3>
+              <p data-i18n="f1.text">Prepara rutinas con series, repeticiones, peso y descanso. Durante la sesión confirmas cada serie con lo que has hecho de verdad.</p>
+              <ul class="checks">
+                <li data-i18n="f1.l1">Fuerza y cardio en la misma rutina</li>
+                <li data-i18n="f1.l2">Calendario semanal de entrenos</li>
+                <li data-i18n="f1.l3">Sesiones en directo, serie a serie</li>
+              </ul>
+            </div>
+            <div class="tour-panel" role="tabpanel" id="panel-exercises" aria-labelledby="tab-exercises">
+              <h3 data-i18n="f4.title">Más de 800 ejercicios, bien explicados.</h3>
+              <p data-i18n="f4.text">Consulta cómo se hace cada ejercicio antes de empezar, con fotos de la posición inicial y final.</p>
+              <ul class="checks">
+                <li data-i18n="f4.l1">Instrucciones paso a paso</li>
+                <li data-i18n="f4.l2">Músculo principal y secundarios</li>
+                <li data-i18n="f4.l3">Filtros por músculo</li>
+              </ul>
+            </div>
+            <div class="tour-panel" role="tabpanel" id="panel-food" aria-labelledby="tab-food">
+              <h3 data-i18n="f2.title">Comidas planificadas, sin complicarte.</h3>
+              <p data-i18n="f2.text">Consulta qué toca comer, marca lo que has comido y revisa las kcal y los macros del día.</p>
+              <ul class="checks">
+                <li data-i18n="f2.l1">Comidas por hora, con ingredientes y cantidades</li>
+                <li data-i18n="f2.l2">Kcal y macros de cada comida</li>
+                <li data-i18n="f2.l3">Lista de la compra a partir de tus planes</li>
+              </ul>
+            </div>
+            <div class="tour-panel" role="tabpanel" id="panel-habits" aria-labelledby="tab-habits">
+              <h3 data-i18n="f6.title">Hábitos que se quedan.</h3>
+              <p data-i18n="f6.text">Elige qué quieres repetir y cada cuánto. Márcalo con un toque y mira tu racha y tu cumplimiento de los últimos 30 días.</p>
+              <ul class="checks">
+                <li data-i18n="f6.l1">Frecuencia a tu medida: cada día, días concretos o veces por semana</li>
+                <li data-i18n="f6.l2">Rachas y cumplimiento de 30 días</li>
+                <li data-i18n="f6.l3">Avisos opcionales</li>
+              </ul>
+            </div>
+            <div class="tour-panel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects">
+              <h3 data-i18n="f3.title">Metas que avanzan.</h3>
+              <p data-i18n="f3.text">Divide un objetivo en tareas y decide el siguiente paso. Cada proyecto muestra su progreso y sus tareas aparecen en tu agenda.</p>
+              <ul class="checks">
+                <li data-i18n="f3.l1">Tareas con fecha y prioridad</li>
+                <li data-i18n="f3.l2">Progreso por estado: ideas, por hacer, en curso y hecho</li>
+                <li data-i18n="f3.l3">Varios proyectos activos a la vez</li>
+              </ul>
+            </div>
+            <div class="tour-panel" role="tabpanel" id="panel-finance" aria-labelledby="tab-finance">
+              <h3 data-i18n="f7.title">Tu dinero, bajo control.</h3>
+              <p data-i18n="f7.text">Apunta ingresos y gastos, ponle un límite a cada categoría y ten a la vista lo que pagas cada mes.</p>
+              <ul class="checks">
+                <li data-i18n="f7.l1">Balance del mes y gasto por categoría</li>
+                <li data-i18n="f7.l2">Presupuesto mensual por categoría</li>
+                <li data-i18n="f7.l3">Suscripciones y próximos cargos</li>
+              </ul>
+            </div>
+            <div class="tour-panel" role="tabpanel" id="panel-agenda" aria-labelledby="tab-agenda">
+              <h3 data-i18n="f5.title">Todo junto en tu calendario.</h3>
+              <p data-i18n="f5.text">Entrenos, comidas, tareas y notas del diario en una sola vista. Eliges un día y ves todo lo que tienes previsto.</p>
+              <ul class="checks">
+                <li data-i18n="f5.l1">Vista de semana y de mes</li>
+                <li data-i18n="f5.l2">Cada tipo de elemento con su color</li>
+                <li data-i18n="f5.l3">Marca lo que ya has hecho</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tour-device">
+            <figure class="phone tour-phone">
+              <div class="tour-screens">
+                <img class="is-active" data-shot="session" src="assets/es-session.jpg" width="540" height="1171" loading="lazy" draggable="false" data-i18n-alt="alt.session" alt="Edición de una sesión de fuerza con series, repeticiones, peso y descanso">
+                <img data-shot="exercise" src="assets/es-exercise.jpg" width="540" height="1171" loading="lazy" draggable="false" data-i18n-alt="alt.exercise" alt="Ficha del ejercicio «Sentadilla con barra» con foto, músculos e instrucciones">
+                <img data-shot="meals" src="assets/es-meals.jpg" width="540" height="1171" loading="lazy" draggable="false" data-i18n-alt="alt.meals" alt="Plan de comidas del día con una comida completada, kcal, macros e ingredientes">
+                <img data-shot="habits" src="assets/es-habits.jpg" width="540" height="1171" loading="lazy" draggable="false" data-i18n-alt="alt.habits" alt="Pantalla de hábitos con el cumplimiento de 30 días, las rachas y los últimos 7 días">
+                <img data-shot="projects" src="assets/es-projects.jpg" width="540" height="1171" loading="lazy" draggable="false" data-i18n-alt="alt.projects" alt="Proyecto «Correr una 10K» con sus tareas y un 25 % de progreso">
+                <img data-shot="finance" src="assets/es-finance.jpg" width="540" height="1171" loading="lazy" draggable="false" data-i18n-alt="alt.finance" alt="Resumen de finanzas del mes con ingresos, gastos, balance y gasto por categoría con presupuesto">
+                <img data-shot="calendar" src="assets/es-calendar.jpg" width="540" height="1171" loading="lazy" draggable="false" data-i18n-alt="alt.calendar" alt="Calendario de SecondBrain con un día que reúne diario, proyecto, comidas y entrenamiento">
+              </div>
+            </figure>
+            <div class="tour-controls">
+              <button type="button" class="round" data-tour-prev aria-label="Anterior" data-i18n-aria="tour.prev">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg>
+              </button>
+              <span class="tour-count" data-tour-count aria-hidden="true">1 / 7</span>
+              <button type="button" class="round" data-tour-toggle aria-label="Pausar el recorrido">
+                <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>
+                <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>
+              </button>
+              <button type="button" class="round" data-tour-next aria-label="Siguiente" data-i18n-aria="tour.next">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="also">
+        <span class="also-label" data-i18n="also.label">Y además</span>
+        <span class="chip" data-i18n="also.journal">Diario y estado de ánimo</span>
+        <span class="chip" data-i18n="also.reminders">Recordatorios</span>
+        <span class="chip" data-i18n="also.theme">Tema claro u oscuro</span>
+        <span class="chip" data-i18n="also.export">Exporta tus datos</span>
+        <span class="chip">Català · Español · English</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="coach">
+    <div class="wrap band-grid">
+      <div class="band-copy">
+        <p class="eyebrow" data-i18n="coach.eyebrow">Coach de IA</p>
+        <h2 data-i18n="coach.title">Él propone. <em>Tú decides.</em></h2>
+        <p class="lead" data-i18n="coach.lead">Cuéntale qué quieres conseguir y te prepara una propuesta: un plan de entrenamiento, una dieta, un hábito, un proyecto o un evento. La revisas y la ajustas antes de guardarla. Si no la confirmas, no se guarda nada.</p>
+        <ul class="checks checks-dark">
+          <li data-i18n="coach.l1">Solo guarda lo que confirmas</li>
+          <li data-i18n="coach.l2">Te pide consentimiento antes de usar la IA</li>
+          <li data-i18n="coach.l3">Es opcional: la app funciona igual sin él</li>
+        </ul>
+      </div>
+      <figure class="chat" aria-label="Ejemplo de conversación con el coach" data-i18n-aria="coach.aria">
+        <p class="bubble bubble-me" data-i18n="chat.me">Quiero preparar una carrera de 10 km para primavera.</p>
+        <p class="bubble bubble-coach" data-i18n="chat.coach">Te propongo tres sesiones por semana. Revísalo y cambia lo que quieras.</p>
+        <div class="proposal">
+          <p class="proposal-label" data-i18n="chat.label">Propuesta del coach</p>
+          <p class="proposal-title" data-i18n="chat.title">Plan de 3 entrenos semanales</p>
+          <ul>
+            <li><span class="day" data-i18n="chat.d1">Mar</span><span data-i18n="chat.s1">Carrera suave · 30 min</span></li>
+            <li><span class="day" data-i18n="chat.d2">Jue</span><span data-i18n="chat.s2">Fuerza: piernas y core</span></li>
+            <li><span class="day" data-i18n="chat.d3">Sáb</span><span data-i18n="chat.s3">Tirada larga · 50 min</span></li>
+          </ul>
+          <div class="proposal-actions">
+            <span class="pill pill-ghost" data-i18n="chat.back">Volver al chat</span>
+            <span class="pill pill-gold" data-i18n="chat.confirm">Confirmar y crear</span>
+          </div>
+        </div>
+        <figcaption data-i18n="chat.caption">Ejemplo ilustrativo</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="privacy">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="priv.eyebrow">Privacidad</p>
+        <h2 data-i18n="priv.title">Tus datos son tuyos.</h2>
+        <p class="lead" data-i18n="priv.lead">SecondBrain no muestra anuncios ni te sigue. Tus datos se sincronizan de forma privada con tu cuenta.</p>
+      </div>
+      <div class="privacy">
+        <div class="privacy-item">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M6 6l12 12"/></svg></span>
+          <p data-i18n="priv.i1">Sin anuncios</p>
+        </div>
+        <div class="privacy-item">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12s3.3-6 9-6 9 6 9 6-3.3 6-9 6-9-6-9-6z"/><circle cx="12" cy="12" r="2.5"/><path d="M4 4l16 16"/></svg></span>
+          <p data-i18n="priv.i2">Sin seguimiento</p>
+        </div>
+        <div class="privacy-item">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/></svg></span>
+          <p data-i18n="priv.i3">Exporta tus datos cuando quieras</p>
+        </div>
+        <div class="privacy-item">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4.5 7h15M9.5 7V4.5h5V7M6.5 7l1 13h9l1-13M10 11v5.5M14 11v5.5"/></svg></span>
+          <p data-i18n="priv.i4">Elimina tu cuenta cuando quieras</p>
+        </div>
+      </div>
+      <p class="center"><a class="link" href="privacidad.html" data-i18n="priv.link">Lee la política de privacidad</a></p>
+    </div>
+  </section>
+
+  <section class="section section-tight">
+    <div class="wrap">
+      <div class="final">
+        <p class="eyebrow" data-i18n="final.eyebrow">Beta por invitación</p>
+        <h2 data-i18n="final.title">Entra en la beta.</h2>
+        <p class="lead" data-i18n="final.lead">SecondBrain está en beta por invitación y es gratis durante esta fase. Escríbenos y te enviaremos el acceso para iPhone o Android.</p>
+        <div class="actions actions-center">
+          <a class="btn btn-primary" data-mailto href="mailto:jordirius.business@gmail.com?subject=Invitaci%C3%B3n%20a%20SecondBrain" data-i18n="cta.invite">Pide una invitación</a>
+          <a class="store" data-store="appStore" href="https://apps.apple.com/es/app/id6839811402" rel="noopener"><small data-i18n="store.on">Disponible en</small><b>App Store</b></a>
+          <span class="store store-soon" data-store="googlePlay"><small data-i18n="store.soon" data-i18n-play="store.on">Próximamente en</small><b>Google Play</b></span>
+        </div>
+        <p class="note" data-i18n="final.note" data-i18n-play="final.notePlay">En iPhone, desde la App Store. En Android, con la prueba cerrada de Google Play: te enviaremos el enlace con la invitación. Disponible en castellano, catalán e inglés.</p>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div>
+      <a class="brand" href="./">
+        <img src="assets/logo.png" alt="" width="32" height="32">
+        <span class="wordmark">secondbrain<span>.</span></span>
+      </a>
+      <p class="small" data-i18n="foot.disclaimer">SecondBrain no es un producto sanitario y sus propuestas no sustituyen el consejo de un profesional. Solo para mayores de 18 años.</p>
+    </div>
+    <div class="footer-links">
+      <a href="privacidad.html" data-i18n="foot.privacy">Política de privacidad</a>
+      <a href="eliminar-cuenta.html" data-i18n="foot.delete">Eliminar tu cuenta</a>
+      <p><span data-i18n="foot.support">Soporte:</span> <a href="mailto:jordirius.business@gmail.com">jordirius.business@gmail.com</a></p>
+      <p><span data-i18n="foot.follow">Síguenos:</span> <a href="https://www.instagram.com/app.secondbrain/" rel="noopener">Instagram · @app.secondbrain</a></p>
+      <p class="small"><span data-i18n="foot.controller">Responsable:</span> Jordi Rius Castro · <span data-i18n="foot.country">España</span></p>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
