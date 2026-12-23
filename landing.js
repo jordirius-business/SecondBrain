@@ -35,7 +35,8 @@
       'cta.invite': 'Demana una invitació',
       'store.on': 'Disponible a',
       'store.soon': 'Aviat a',
-      'hero.note': 'Beta per invitació · iPhone i Android · Gratuïta durant la beta',
+      'store.launch': 'Des del 12 de gener a',
+      'hero.note': 'Oberta a tothom el 12 de gener · Abans, per invitació · iPhone i Android · Gratuïta durant la beta',
       'alt.calendar': 'Calendari de SecondBrain amb un dia que reuneix diari, projecte, àpats i entrenament',
       'hero.chipA': 'Una sola agenda',
       'hero.chipB': 'Tu confirmes cada canvi',
@@ -156,7 +157,8 @@
       'cta.invite': 'Request an invite',
       'store.on': 'Available on',
       'store.soon': 'Coming soon to',
-      'hero.note': 'Invite-only beta · iPhone and Android · Free during the beta',
+      'store.launch': 'From 12 January on',
+      'hero.note': 'Open to everyone on 12 January · Invite-only until then · iPhone and Android · Free during the beta',
       'alt.calendar': 'SecondBrain calendar with a day that brings together journal, project, meals and training',
       'hero.chipA': 'One agenda',
       'hero.chipB': 'You confirm every change',
@@ -280,8 +282,9 @@
   document.querySelectorAll('[data-i18n-alt]').forEach((node) => { es[node.dataset.i18nAlt] ??= node.alt; });
   document.querySelectorAll('[data-i18n-aria]').forEach((node) => { es[node.dataset.i18nAria] ??= node.getAttribute('aria-label'); });
 
-  // Store badges.
-  document.querySelectorAll('[data-store="appStore"]').forEach((link) => { link.href = STORE_LINKS.appStore; });
+  // Store badges. Until registration opens (12-01-2027) the App Store badge in the HTML is a span
+  // without a link, so nobody downloads the app without an invite; then it goes back to an <a>.
+  document.querySelectorAll('a[data-store="appStore"]').forEach((link) => { link.href = STORE_LINKS.appStore; });
   if (STORE_LINKS.googlePlay) {
     document.querySelectorAll('[data-i18n-play]').forEach((node) => { node.dataset.i18n = node.dataset.i18nPlay; });
     document.querySelectorAll('[data-store="googlePlay"]').forEach((badge) => {
